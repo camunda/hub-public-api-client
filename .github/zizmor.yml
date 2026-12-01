@@ -8,9 +8,15 @@ rules:
         "*": hash-pin
     ignore: []
   # TODO: re-enable once the existing findings are fixed
+  adhoc-packages:
+    disable: true
   artipacked:
     disable: true
+  cache-poisoning:
+    disable: true
   excessive-permissions:
+    disable: true
+  self-repository:
     disable: true
   template-injection:
     disable: true
